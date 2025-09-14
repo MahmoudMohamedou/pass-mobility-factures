@@ -1,0 +1,25 @@
+{
+  "name": "pass-mobility-factures",
+  "version": "1.0.0",
+  "main": "index.js",
+  "bin": {
+    "pass-mobility": "./bin/pass-mobility.ps1"
+  },
+  "scripts": {
+    "start": "tsc && node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.1.0",
+    "typescript": "^5.9.2"
+  }
+}
